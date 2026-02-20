@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 1fr 150px;
+    grid-template-rows: auto 1fr 100px;
+    grid-template-areas:
+        "header header header"
+        "section content sidebar"
+        "fooder fooder fooder";
+    height: 100vh;
+    gap: 10px;
+}
+
+.item {
+    background-color: gray;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.header {
+    grid-area: header;
+}
+
+.sidebar {
+    grid-area: sidebar;
+}
+
+.section {
+    grid-area: auto;
+}
+
+.content {
+    grid-area: content;
+}
+
+.fooder {
+    grid-area: fooder;
+}
